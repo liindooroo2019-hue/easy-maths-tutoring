@@ -22,14 +22,15 @@
 - Prior method: manual drag-and-drop deploy — apparently unsuccessful or problematic (user said "try netlify again")
 - Current method: Bolt's built-in Netlify connection via Settings → Domains & Hosting → Hosting Provider dropdown
 - Rationale: user's manual approach wasn't working; Bolt-native integration avoids manual steps
-- Prerequisite: Netlify account may need to be connected/authorized before the provider dropdown appears
-- Workflow involves: unpublishing existing Bolt-hosted site first (if published), then switching provider, then Publish button in top-right
+- Key constraint: the Hosting Provider dropdown only appears when the project is **unpublished**; if the site is still live on Bolt hosting, the dropdown stays hidden
+- Unpublish workflow: click Publish button (top-right) → Unpublish → confirm
+- After unpublishing: navigate to Project name (top-left) → All project settings → Domains & Hosting → select Netlify → Publish
 
 ## Open questions & assumptions
 
 - Actual app purpose, features, and content are unknown
 - Whether the user has successfully connected their Netlify account is unknown
 - Whether prior manual deploy failures were due to build output, credentials, or UI confusion is unknown
-- Assumption: user can access Bolt's "All project settings" and "Domains & Hosting" page
+- Whether the user has tried unpublishing yet is unknown — awaiting confirmation
 - Unknown if custom domain configuration will be needed after initial publish
 - Unknown whether Git-based deployment will be needed later
