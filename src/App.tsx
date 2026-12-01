@@ -37,7 +37,7 @@ function FloatingCta({ onClick }: { onClick: () => void }) {
   return (
     <button
       onClick={onClick}
-      className="fixed bottom-6 right-6 z-50 bg-teal-600 hover:bg-teal-700 text-white px-6 py-3.5 rounded-full font-bold text-sm shadow-xl transition-all hover:scale-105 flex items-center gap-2"
+      className="fixed bottom-6 left-6 z-50 bg-teal-600 hover:bg-teal-700 text-white px-6 py-3.5 rounded-full font-bold text-sm shadow-xl transition-all hover:scale-105 flex items-center gap-2"
     >
       <Send className="w-4 h-4" />
       {t.floatingCta}
