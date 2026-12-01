@@ -10,6 +10,7 @@ function LangSwitcher() {
     { key: 'en', code: 'EN', label: 'English' },
     { key: 'ja', code: 'JP', label: '日本語' },
     { key: 'ko', code: 'KO', label: '한국어' },
+    { key: 'zh', code: 'CN', label: '中文' },
   ];
   return (
     <div className="flex items-center gap-1 bg-teal-800/80 rounded-full px-2 py-1 shadow-md border border-teal-600">

@@ -1,6 +1,6 @@
 import { createContext, useContext, useState, ReactNode } from 'react';
 
-type Lang = 'en' | 'ja' | 'ko';
+type Lang = 'en' | 'ja' | 'ko' | 'zh';
 
 interface I18nContextType {
   lang: Lang;
