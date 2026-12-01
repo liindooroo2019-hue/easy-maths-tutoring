@@ -498,7 +498,6 @@ export const intlTranslations = {
       { text: '英语' },
       { text: '日语' },
       { text: '韩语' },
-      { text: '中文' },
     ],
     contactOnlineTitle: '完全在线',
     contactOnlineBody: '所有课程均通过Microsoft Teams在线进行，任何国家的学生都可以参加。',

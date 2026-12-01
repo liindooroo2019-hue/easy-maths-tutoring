@@ -690,7 +690,6 @@ export const translations = {
       { icon: '•', text: '英语' },
       { icon: '•', text: '日语' },
       { icon: '•', text: '韩语' },
-      { icon: '•', text: '中文' },
     ],
     locationTitle: '上课地点',
     locationBody: '面授课程地点：\nCentral Park Residences\n181 Clarence Road\nIndooroopilly QLD 4068\n\n请咨询了解当前可预约时间。',
